@@ -9,6 +9,8 @@ com três agentes: **AS** (Agente Sistema), **AA** (Agente Atendente) e **AC** (
 Tipos de senha: **SP** (Prioritária), **SE** (Retirada de Exames) e **SG** (Geral).
 O objetivo é praticar desenvolvimento Web com React, organização de projeto, documentação e Git/GitHub.
 
+**Vídeo de apresentação:** [video-apresentacao.mp4](video-apresentacao.mp4)
+
 ## Membros
 
 | Nome | Matrícula | Papel |
